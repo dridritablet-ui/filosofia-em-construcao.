@@ -1,0 +1,19 @@
+FILOSOFIA EM CONSTRUÇÃO
+
+Arquivos:
+- index.html: estrutura da plataforma
+- styles.css: identidade visual
+- data.js: módulos e assuntos
+- app.js: busca, progresso, marcação de assuntos e caderno
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. No repositório, abra Add file > Upload files.
+2. Envie os quatro arquivos juntos para a raiz do repositório.
+3. Clique em Commit changes.
+4. Abra Settings > Pages.
+5. Em Build and deployment, escolha Deploy from a branch.
+6. Selecione main e /(root), depois Save.
+7. Aguarde a publicação.
+
+A plataforma contém 20 módulos e 115 assuntos introdutórios. Os resumos são guias breves para orientar o estudo, não substituem a leitura das obras e fontes indicadas.
+O progresso e o caderno são salvos no armazenamento local do navegador/dispositivo.

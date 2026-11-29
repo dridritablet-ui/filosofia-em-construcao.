@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8e8f0"><title>Filosofia em Construção</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="brandmark">✳</div><div><p class="eyebrow">MINHA CENTRAL DE ESTUDOS</p><h1>Filosofia <span>em Construção</span></h1><p class="sub">Um caminho de perguntas, ideias e pensamento crítico.</p></div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">SUA JORNADA FILOSÓFICA</p><h2>Pensar também é aprender a perguntar.</h2><p>Explore os módulos no seu ritmo. Cada assunto traz uma explicação breve, conceitos essenciais e um ponto para guardar.</p></div><div class="hero-icon">☼</div></section>
+<section class="stats"><article><strong id="doneCount">0</strong><span>assuntos concluídos</span></article><article><strong id="totalCount">0</strong><span>assuntos disponíveis</span></article><article><strong id="percent">0%</strong><span>progresso geral</span></article></section>
+<section class="progress-wrap"><div class="progress-label"><span>Seu progresso</span><span id="progressText">0 de 0</span></div><div class="track"><div id="progressBar"></div></div></section>
+<div class="section-heading"><div><p class="eyebrow">CONTEÚDO PROGRAMÁTICO</p><h2>Seus módulos</h2></div><input id="search" type="search" placeholder="Buscar assunto..." aria-label="Buscar assunto"></div>
+<div id="modules" class="modules"></div>
+<section class="notes"><div><p class="eyebrow">SEU ESPAÇO DE REFLEXÃO</p><h2>Caderno filosófico</h2><p>Anote dúvidas, ideias, exemplos e relações que você fizer durante os estudos.</p></div><textarea id="notes" placeholder="O que chamou sua atenção? Que pergunta ficou?"></textarea><button id="saveNotes">Salvar anotações</button><small id="noteStatus" aria-live="polite"></small></section>
+<footer>Feito para estudar com calma, curiosidade e pensamento crítico. <span>♡</span></footer>
+</main>
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-card"><button class="close" id="closeModal" aria-label="Fechar">×</button><p class="eyebrow" id="modalModule"></p><h2 id="modalTitle"></h2><p id="modalSummary"></p><div class="concept"><b>Conceitos essenciais</b><p id="modalConcepts"></p></div><div class="remember"><b>Para lembrar</b><p id="modalRemember"></p></div><label class="checkline"><input type="checkbox" id="completed"> Marcar assunto como concluído</label></div></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
